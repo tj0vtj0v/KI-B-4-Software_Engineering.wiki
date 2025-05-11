@@ -1,7 +1,6 @@
 ---
 
 <p align="center">
-  <a href="#table-of-contents">Back to Top</a> •
   <a href="LICENSE">MIT License</a> •
   <a href="mailto:burdorftjorven@gmail.com">Contact</a>
 </p>

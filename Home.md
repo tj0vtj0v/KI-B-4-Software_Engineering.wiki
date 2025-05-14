@@ -1,7 +1,8 @@
 # Project Wiki
 
-Welcome to the project wiki! This home page outlines our agile workflow and points you to each phase of the development process. Click any section to dive into details.  
-_All of the following subsections will be moved to separate pages._
+Welcome to the project wiki! This serves as the central hub for all documentation related to the project. It outlines the test-driven development workflow, details the project structure, and provides guidance through each phase of the software engineering process.
+
+Each major topic listed in the Table of Contents has its own dedicated page. The chapters below include a brief overview and a link to the corresponding detailed section.
 
 ---
 
@@ -9,48 +10,53 @@ _All of the following subsections will be moved to separate pages._
 
 1. [Project Overview](#project-overview)  
 2. [Workflow & Iterative Plan](#workflow--iterative-plan)  
-3. [Requirement Engineering](#requirement-engineering)  
-   1. [Stakeholder Identification](#stakeholder-identification)  
-   2. [Elicitation & Prioritization](#elicitation--prioritization)  
-   3. [Functional & Non-Functional Requirements](#functional--non-functional-requirements)  
-4. [Software Architecture](#software-architecture)  
-5. [Software Design](#software-design)  
-6. [Implementation & Iterations](#implementation--iterations)  
-   1. [Iteration 1: …](#iteration-1)  
-   2. [Iteration 2: …](#iteration-2)  
-   3. [Iteration 3: …](#iteration-3)  
-7. [Testing & Quality Assurance](#testing--quality-assurance)  
-8. [Traceability Matrix](#traceability-matrix)  
-9. [Assumptions & System Boundaries](#assumptions--system-boundaries)  
-10. [Interfaces to Other Components](#interfaces-to-other-components)  
+3. [Requirement Engineering](#requirement-engineering)
+   1. Functional Requirements
+   2. Non-functional Requirements
+4. [Development Environment]
+   1. Technology Justification
+   2. Project Management
+   3. Guidelines and Naming Conventions
+       1. Branching + Pull requests
+       2. Iteration Template
+       3. Code
+       4. Tests
+5. [Software Architecture](#software-architecture)
+   1. Overview
+   2. Assumptions
+   3. Interfaces
+   4. Components
+6. [Software Design](#software-design)
+   1. UML - Diagram + Relationen
+7. [Implementation & Iterations](#implementation--iterations)  
+   1. Procedure doc: base facts -> req -> Feindesig -> design patternn -> design pattern -> DoD -> tests -> impl -> tracebility matrix update -> lessons learned -> improvement concept
+   2. [Iteration 1: …](#iteration-1)
+   3. [Iteration 2: …](#iteration-2)  
+   4. [Iteration 3: …](#iteration-3)  
+7. [Testing & Quality Assurance](#testing--quality-assurance) 
+   1. Procedure
+   2. Tested
+8. [Traceability Matrix](#traceability-matrix) 
 11. [References & Sources](#references--sources)  
-
 ---
 
 ## Project Overview  
-_A brief summary of scope, objectives, and deliverables._
 
----
+This section outlines the general scope of the project, its goals, and expected deliverables.  
+It also describes the structure and focus of the implementation.
 
-## Workflow & Iterative Plan  
-_Outline of our agile cycles, Definition of Done, and how we’ll demo working software at the end of each sprint._
+[Read the full Project Overview](https://github.com/tj0vtj0v/KI-B-4-Software_Engineering/wiki/Project-Overview)
 
 ---
 
 ## Requirement Engineering  
 Detailed breakdown of how we gather, document, and manage requirements.
+_Functional & Non-Functional Requirements_
 
-### Stakeholder Identification  
-- Identify users, sponsors, and external interfaces  
-- Stakeholder map and roles
+---
 
-### Elicitation & Prioritization  
-- Techniques (interviews, workshops)  
-- MoSCoW prioritization
-
-### Functional & Non-Functional Requirements  
-- Functional: safety, technical processes, interfaces  
-- Non-functional: performance, reliability, maintainability
+## Workflow & Iterative Plan  
+_Outline of our agile cycles, Definition of Done, and how we’ll demo working software at the end of each sprint._
 
 ---
 

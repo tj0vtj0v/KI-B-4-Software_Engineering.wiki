@@ -8,8 +8,8 @@ Each major topic listed in the Table of Contents has its own dedicated page. The
 
 ## Table of Contents
 
-1. [Project Overview](#Project-Overview)  
-2. [Workflow & Iterative Plan](#Workflow-&-Iterative-Plan)  
+1. [Project Overview](#project-overview)  
+2. [Workflow & Iterative Plan](#workflow--iterative-plan)  
 3. [Requirement Engineering](#requirement-engineering)
    1. Functional Requirements
    2. Non-functional Requirements

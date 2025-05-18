@@ -13,7 +13,8 @@ Each major topic listed in the Table of Contents has its own dedicated page. The
 3. [Requirements Engineering](#requirements-engineering)  
    1. [Functional Requirements]
    2. [Non-functional Requirements]
-4. [Development Environment]
+4. [Development Environment](#development-environment)
+(-> for subpage:
    1. Technology Justification
    2. Project Management
    3. Guidelines and Naming Conventions
@@ -21,23 +22,38 @@ Each major topic listed in the Table of Contents has its own dedicated page. The
        2. Iteration Template
        3. Code
        4. Tests
+)
 5. [Software Architecture](#software-architecture)
    1. Overview
    2. Assumptions
    3. Interfaces
    4. Components
 6. [Software Design](#software-design)
+(-> for subpage:
    1. UML - Diagram + Relationen
+)
 7. [Implementation & Iterations](#implementation--iterations)  
+(-> for subpage:
    1. Procedure doc: base facts -> req -> Feindesig -> design patternn -> design pattern -> DoD -> tests -> impl -> tracebility matrix update -> lessons learned -> improvement concept
    2. [Iteration 1: …](#iteration-1)
    3. [Iteration 2: …](#iteration-2)  
    4. [Iteration 3: …](#iteration-3)  
+)
 7. [Testing & Quality Assurance](#testing--quality-assurance) 
+(-> for subpage:
    1. Procedure
    2. Tested
+)
 8. [Traceability Matrix](#traceability-matrix) 
+(-> for subpage:
+req id, req name, prio, status, class name, test-class/method, notes, 
+)
 11. [References & Sources](#references--sources)  
+(-> for subpage:
+- Sources
+- Tools
+- AI Usage  
+)
 ---
 
 ## Project Overview  
@@ -69,68 +85,73 @@ This chapter describes the process of specifying and organizing the system requi
 
 ---
 
-## Software Architecture  
-_High-level structure, component diagram, technology stack, and architectural decisions._
+## Development Environment
+
+This chapter outlines the tools, technologies, and processes selected to enable efficient and maintainable software development. It includes the rationale behind technology choices, project management approaches, and coding guidelines such as naming conventions, branching strategies, and testing practices.
+
+[Detailed Environment Description](https://github.com/tj0vtj0v/KI-B-4-Software_Engineering/wiki/Development-Environment)
 
 ---
 
-## Software Design  
-_Major modules, data models, and component interactions._  
-> **Note:** Detailed class- or sequence-level design will be defined just before each iteration’s Definition of Done.
+## Software Architecture  
+ 
+This chapter presents the overall structural design of the software system, detailing its key architectural elements and decisions.
+
+**Overview:** Provides a high-level description of the system’s architecture, outlining its main components and their relationships.
+
+**Assumptions:** Lists foundational premises and constraints created to establish a complete conceptual model that guides architectural choices and system behavior.
+
+**Interfaces:** Describes the defined interaction points between components, external systems, and users.
+
+**Components:** Details the individual modules or units within the system, explaining their responsibilities and how they collaborate.
+
+[Explore the Stack Architecture](https://github.com/tj0vtj0v/KI-B-4-Software_Engineering/wiki/Software-Architecture)
+
+---
+
+## Software Design
+
+This chapter outlines the key design elements of the software, focusing on major modules, data structures, and how components interact. It establishes a conceptual foundation for implementation.
+
+[Evaluate the initial Design Choices](https://github.com/tj0vtj0v/KI-B-4-Software_Engineering/wiki/Software-Design)
 
 ---
 
 ## Implementation & Iterations
 
-### Iteration 1: [Title of Iteration]  
-- Goals and selected user stories  
-- Definition of Done  
-- Deliverables and demo links
+This chapter documents the structured development process and iterative progress of the project.
 
-### Iteration 2: [Title of Iteration]  
-- …
+**Procedure:** Describes the standardized workflow followed in each iteration.
 
-### Iteration 3: [Title of Iteration]  
-- …
+**Iterations:** Summarizes each development cycle in a separate Document.
 
-*(Add more as needed — minimum three iterations.)*
+[Full Iteration Overview](https://github.com/tj0vtj0v/KI-B-4-Software_Engineering/wiki/Implementation-&-Iterations)
 
 ---
 
-## Testing & Quality Assurance  
-- Unit, integration, and system tests  
-- Test plans and results  
-- Bug tracking and resolution process
+## Testing & Quality Assurance
+
+This chapter summarizes the testing strategy and quality measures. It includes the testing procedure, coverage decisions, and expected benefits.
+
+[The Testing Plan](https://github.com/tj0vtj0v/KI-B-4-Software_Engineering/wiki/Testing-&-Quality-Assurance)
 
 ---
 
-## Traceability Matrix  
-_Link requirements → design → test cases → test results to ensure full coverage._  
-Will be tracked via release tags.
+## Traceability Matrix
+
+This chapter defines a matrix that tracks each requirement throughout the development process, ensuring full coverage and providing traceability.
+
+[Traceability Matrix Details](https://github.com/tj0vtj0v/KI-B-4-Software_Engineering/wiki/Traceability-Matrix)
 
 ---
 
-## Assumptions & System Boundaries  
-- In-scope vs. out-of-scope  
-- Key assumptions made during planning
+## References & Sources
+
+This chapter provides an overview of all referenced materials, utilized tools, and the role of AI assistance in the project.
+
+[Detailed References & Sources](https://github.com/tj0vtj0v/KI-B-4-Software_Engineering/wiki/References-&-Sources)
+
 
 ---
 
-## Interfaces to Other Components  
-_This section catalogs every external system, device, or module our solution interacts with. For each interface, we define its purpose, communication protocol or data format, connection details, and any special considerations._
-
-| Interface               | Description                             | Pattern                | Protocol / Data Format     | Notes                           |
-|------------------------:|-----------------------------------------|------------------------|----------------------------|---------------------------------|
-| Functionality           | What it is doing                        | Used Design Pattern    | Communication Technology   | Important Information   |
-
----
-
-## References & Sources  
-- Technical process documentation  
-- AI Usage  
-  > **Note:** To date, AI assistance has been employed to produce well-structured, grammatically polished content and to establish a clear project and wiki framework. (including this declaration :) )
-- External libraries or code reused  
-
----
-
-*Last updated: 2025-05-12*  
+*Last updated: 2025-05-18*  

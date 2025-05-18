@@ -11,49 +11,50 @@ Each major topic listed in the Table of Contents has its own dedicated page. The
 1. [Project Overview](#project-overview)  
 2. [Workflow & Iterative Plan](#workflow--iterative-plan)  
 3. [Requirements Engineering](#requirements-engineering)  
-   1. [Functional Requirements]
-   2. [Non-functional Requirements]
-4. [Development Environment](#development-environment)
-(-> for subpage:
-   1. Technology Justification
-   2. Project Management
-   3. Guidelines and Naming Conventions
-       1. Branching + Pull requests
-       2. Iteration Template
-       3. Code
-       4. Tests
-)
-5. [Software Architecture](#software-architecture)
-   1. Overview
-   2. Assumptions
-   3. Interfaces
-   4. Components
-6. [Software Design](#software-design)
-(-> for subpage:
-   1. UML - Diagram + Relationen
-)
+   1. [Functional Requirements]  
+   2. [Non-functional Requirements]  
+4. [Development Environment](#development-environment)  
+(-> for subpage:  
+   1. Technology Justification  
+   2. Project Management  
+   3. Guidelines and Naming Conventions  
+       1. Branching + Pull requests  
+       2. Iteration Template  
+       3. Code  
+       4. Tests  
+)  
+5. [Software Architecture](#software-architecture)  
+   1. Overview  
+   2. Assumptions  
+   3. Interfaces  
+   4. Components  
+6. [Software Design](#software-design)  
+(-> for subpage:  
+   1. UML - Diagram + Relationen  
+)  
 7. [Implementation & Iterations](#implementation--iterations)  
-(-> for subpage:
-   1. Procedure doc: base facts -> req -> Feindesig -> design patternn -> design pattern -> DoD -> tests -> impl -> tracebility matrix update -> lessons learned -> improvement concept
-   2. [Iteration 1: …](#iteration-1)
+(-> for subpage:  
+   1. Procedure doc: base facts -> req -> Feindesig -> design patternn -> design pattern -> DoD -> tests -> impl -> tracebility matrix update -> lessons learned -> improvement concept  
+   2. [Iteration 1: …](#iteration-1)  
    3. [Iteration 2: …](#iteration-2)  
    4. [Iteration 3: …](#iteration-3)  
-)
-7. [Testing & Quality Assurance](#testing--quality-assurance) 
-(-> for subpage:
-   1. Procedure
-   2. Tested
-)
-8. [Traceability Matrix](#traceability-matrix) 
-(-> for subpage:
-req id, req name, prio, status, class name, test-class/method, notes, 
-)
-11. [References & Sources](#references--sources)  
-(-> for subpage:
-- Sources
-- Tools
+)  
+8. [Testing & Quality Assurance](#testing--quality-assurance)  
+(-> for subpage:  
+   1. Procedure  
+   2. Tested  
+)  
+9. [Traceability Matrix](#traceability-matrix)  
+(-> for subpage:  
+   req id, req name, prio, status, class name, test-class/method, notes,  
+)  
+10. [References & Sources](#references--sources)  
+(-> for subpage:  
+- Sources  
+- Tools  
 - AI Usage  
 )
+
 ---
 
 ## Project Overview  
@@ -119,11 +120,11 @@ This chapter outlines the key design elements of the software, focusing on major
 
 ## Implementation & Iterations
 
-This chapter documents the structured development process and iterative progress of the project.
+This chapter documents the structured development process and the project's iterative progress.
 
 **Procedure:** Describes the standardized workflow followed in each iteration.
 
-**Iterations:** Summarizes each development cycle in a separate Document.
+**Iterations:** Summarizes each development cycle in a separate document.
 
 [Full Iteration Overview](https://github.com/tj0vtj0v/KI-B-4-Software_Engineering/wiki/Implementation-&-Iterations)
 
@@ -131,7 +132,7 @@ This chapter documents the structured development process and iterative progress
 
 ## Testing & Quality Assurance
 
-This chapter summarizes the testing strategy and quality measures. It includes the testing procedure, coverage decisions, and expected benefits.
+This chapter summarizes the testing strategy and quality measures. It includes the testing procedure, coverage decisions, and expected outcomes.
 
 [The Testing Plan](https://github.com/tj0vtj0v/KI-B-4-Software_Engineering/wiki/Testing-&-Quality-Assurance)
 
@@ -150,7 +151,6 @@ This chapter defines a matrix that tracks each requirement throughout the develo
 This chapter provides an overview of all referenced materials, utilized tools, and the role of AI assistance in the project.
 
 [Detailed References & Sources](https://github.com/tj0vtj0v/KI-B-4-Software_Engineering/wiki/References-&-Sources)
-
 
 ---
 

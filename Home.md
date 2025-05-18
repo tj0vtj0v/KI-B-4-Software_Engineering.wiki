@@ -8,8 +8,8 @@ Each major topic listed in the Table of Contents has its own dedicated page. The
 
 ## Table of Contents
 
-1. [Project Overview](#project-overview)  
-2. [Workflow & Iterative Plan](#workflow--iterative-plan)  
+1. [Project Overview](#Project-Overview)  
+2. [Workflow & Iterative Plan](#Workflow-&-Iterative-Plan)  
 3. [Requirement Engineering](#requirement-engineering)
    1. Functional Requirements
    2. Non-functional Requirements
@@ -49,14 +49,17 @@ It also describes the structure and focus of the implementation.
 
 ---
 
-## Requirement Engineering  
-Detailed breakdown of how we gather, document, and manage requirements.
-_Functional & Non-Functional Requirements_
+## Workflow & Iterative Plan  
+
+This chapter outlines the entire development workflow, the structure of agile iterations, and the deliverables at the end of each sprint.
+
+[View the complete workflow](https://github.com/tj0vtj0v/KI-B-4-Software_Engineering/wiki/Workflow-&-Iterative-Plan)
 
 ---
 
-## Workflow & Iterative Plan  
-_Outline of our agile cycles, Definition of Done, and how we’ll demo working software at the end of each sprint._
+## Requirement Engineering  
+Detailed breakdown of how we gather, document, and manage requirements.
+_Functional & Non-Functional Requirements_
 
 ---
 

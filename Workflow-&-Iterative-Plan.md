@@ -1,5 +1,3 @@
-# Workflow & Iterative Plan
-
 The development workflow is structured in two main phases:
 
 **Advance Planning (Rough Design)** takes place prior to the first sprint and focuses on defining the project's architectural foundation, setting up the development environment, and establishing standards and guidelines. **Iterative Execution (Agile Sprints)** follows, consisting of structured development cycles that deliver functional software in small, validated increments.

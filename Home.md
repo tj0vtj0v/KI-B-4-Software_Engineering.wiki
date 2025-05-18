@@ -10,9 +10,9 @@ Each major topic listed in the Table of Contents has its own dedicated page. The
 
 1. [Project Overview](#project-overview)  
 2. [Workflow & Iterative Plan](#workflow--iterative-plan)  
-3. [Requirement Engineering](#requirement-engineering)
-   1. Functional Requirements
-   2. Non-functional Requirements
+3. [Requirements Engineering](#requirements-engineering)  
+   1. [Functional Requirements]
+   2. [Non-functional Requirements]
 4. [Development Environment]
    1. Technology Justification
    2. Project Management
@@ -57,9 +57,15 @@ This chapter outlines the entire development workflow, the structure of agile it
 
 ---
 
-## Requirement Engineering  
-Detailed breakdown of how we gather, document, and manage requirements.
-_Functional & Non-Functional Requirements_
+## Requirements Engineering  
+
+This chapter describes the process of specifying and organizing the system requirements. It is divided into two main categories:
+
+**Functional Requirements** define what the system should do — the specific features, interactions, and behaviors expected from the software.
+
+**Non-functional Requirements** describe how the system should perform — including constraints and quality aspects.
+
+[Full Requirement Documentation](https://github.com/tj0vtj0v/KI-B-4-Software_Engineering/wiki/Requirements-Engineering)
 
 ---
 

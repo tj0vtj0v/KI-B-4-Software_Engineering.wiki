@@ -6,7 +6,7 @@
 </p>
 
 <p align="center">
-  <em>Note: This page likely contains AI-generated content.</em>
+  <em>This page likely contains AI-generated content.</em>
 </p>
 
 <p align="center">

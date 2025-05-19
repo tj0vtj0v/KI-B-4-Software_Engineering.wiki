@@ -83,7 +83,7 @@ This template must be used for every sprint retrospective:
 
 ---
 
-## Testing Standards
+### Testing Standards
 
 - **Framework**: `pytest`
 - **Test file naming**: `test_<module>.py` or `Test<Class>.py`

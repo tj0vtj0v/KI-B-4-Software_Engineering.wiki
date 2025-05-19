@@ -53,7 +53,7 @@ This chapter outlines the tools, technologies, and processes selected to enable 
 
 ---
 
-## Iteration Template
+### Iteration Template
 
 This template must be used for every sprint retrospective:
 
@@ -70,7 +70,7 @@ This template must be used for every sprint retrospective:
 
 ---
 
-## Code Conventions
+### Code Conventions
 
 - **Style guide**: adhere to [PEP 8](https://www.python.org/dev/peps/pep-0008/) standards.
 - **Naming conventions**

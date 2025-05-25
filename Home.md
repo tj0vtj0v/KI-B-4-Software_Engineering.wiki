@@ -66,9 +66,9 @@ This chapter presents the overall structural design of the software system, deta
 
 **Assumptions:** Lists foundational premises and constraints created to establish a complete conceptual model that guides architectural choices and system behavior.
 
-**Interfaces:** Describes the defined interaction points between components, external systems, and users.
+**Interfaces of Components:** Describes the defined interaction points between components, external systems, and users.
 
-**Components:** Details the individual modules or units within the system, explaining their responsibilities and how they collaborate.
+**Implementation and Fine Design:** Details the most important modules or units within the system, outlining their logic.
 
 [Explore the Stack Architecture](https://github.com/tj0vtj0v/KI-B-4-Software_Engineering/wiki/Software-Architecture)
 

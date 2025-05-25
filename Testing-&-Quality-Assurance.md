@@ -1,4 +1,4 @@
-This chapter outlines the processes and standards implemented to ensure the software’s quality, correctness, and reliability throughout development.
+This chapter outlines the processes and standards implemented to ensure the software’s quality, correctness, and reliability throughout development. The testing approach includes module and integration tests, executed bottom-up. All tests are designed as black-box tests, aiming for a C0 code coverage of at least 90%.
 
 ## Testing Procedure
 

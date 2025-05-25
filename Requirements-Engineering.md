@@ -1,5 +1,3 @@
-# Microwave Defrosting System – Requirements Specification
-
 The requirements defined in this document address the key functionalities of the microwave system, focusing on:
 
 - Door-open interruption  

@@ -26,6 +26,9 @@ These functionalities represent essential subsystems necessary for implementing 
 - **REQ-1.1.4 Interior Lighting Safety Interlock**  
   The interior light activates during program operation or when the door is open, and turns off otherwise.
 
+- **REQ-1.1.5 Alert Control**  
+  The Alert is engaged when immediate attention or action is necessary.
+
 ---
 
 ### 1.2 Operational and Technical Functional Requirements

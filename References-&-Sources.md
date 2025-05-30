@@ -23,6 +23,7 @@ The project was developed and maintained using the following tools:
 - **Code Quality**: flake8, coverage.py
 - **Project Management**: GitHub Projects
 - **CI/CD**: GitHub Actions (for testing, linting, and coverage enforcement)
+- **Diagrams**: [Plantuml](https://www.plantuml.com)
 - **Writing Assistance**: ChatGPT
 - **Coding Assistance**: GitHub Copilot
 

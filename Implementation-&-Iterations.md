@@ -19,6 +19,6 @@ The implementation process is organized into three primary phases:
 
 ## Iteration Summaries
 
-### [Iteration 1: Create the structural Backbone]()  
-- **Goal:** Establish a robust project structure and create a comprehensive wiki to document processes and conventions.  
+### [Iteration 1: Development of a Robust Main System Loop](https://github.com/tj0vtj0v/KI-B-4-Software_Engineering/wiki/Iteration-1-%E2%80%90-Main-Control)
+- **Goal:** Implement a stable and continuous main loop that coordinates system components and handles errors effectively  
 - **Outcome:**  

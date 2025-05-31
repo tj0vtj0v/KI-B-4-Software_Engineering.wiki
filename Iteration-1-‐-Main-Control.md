@@ -105,22 +105,59 @@ Main System Loop with Error Handling
 
 ## 8. Implementation Summary  
 
-- Commit `<short-hash>`: [What was done](https://github.com/tj0vtj0v/KI-B-4-Software_Engineering/commit/<long-hash>)  
-- Pull Request #<pr-number>: [What was done](https://github.com/tj0vtj0v/KI-B-4-Software_Engineering/pull/<pr-number>)  
+- Commit `9665833`: [Define Required Tests](https://github.com/tj0vtj0v/KI-B-4-Software_Engineering/commit/96658338adc5448e325401f9141ba1e71c94b513)  
+- Commit `fd84d3e`: [Set Up Project Directory Structure](https://github.com/tj0vtj0v/KI-B-4-Software_Engineering/commit/fd84d3e4eaae2839393318a2054c90174ce1d52d)  
+- Commit `b3b96d7`: [Implement Logger and Create Mock Modules](https://github.com/tj0vtj0v/KI-B-4-Software_Engineering/commit/b3b96d7f4948ddd489a73c3cb0dfa5d9e932693e)  
+- Commit `fc18bb6`: [Develop System Control and Emergency Logic](https://github.com/tj0vtj0v/KI-B-4-Software_Engineering/commit/fc18bb6e12949628fa3fdc28c88848c42cca9842)  
+- Commit `7f32d97`: [Update Diagrams and Documentation Assets](https://github.com/tj0vtj0v/KI-B-4-Software_Engineering/commit/7f32d97046956e5055598537c020709c3b1e5d2c)  
+- Commits `2315f2c`, `5177bb3`, `438bedf`, `852134b`: Apply Minor Code and Documentation Updates
+
+- Pull Request `#12`: [Merge Final Main Loop into `main`](https://github.com/tj0vtj0v/KI-B-4-Software_Engineering/pull/12)  
+
+
+---
+## 9. Lessons Learned
+
+### Successes  
+- Efficient and rapid implementation of all three modules thanks to thorough upfront planning  
+- CI/CD pipeline functioned correctly and supported development as intended  
+
+### Challenges  
+- Test cases had to be restructured to support dependency injection, which added overhead  
+- Mocking the logging system turned out to be more time-consuming than implementing the actual logger  
 
 ---
 
-## 9. Lessons Learned  
+## 10. Improvement Plan
 
-- **Successes:** …  
-- **Challenges:** …
+### Dependency Injection  
+
+**Cause:**  
+- Lack of initial dependency injection made testing unnecessarily difficult  
+
+**Prevention:**  
+- Adopt dependency injection as a standard practice from the beginning  
+
+**Likelihood of Recurrence:**  
+- Low to none  
+
+**Contingency:**  
+- Update and enforce development guidelines if the issue reappears  
 
 ---
 
-## 10. Improvement Plan  
+### Mocking Simple Modules  
 
-### Challenge  
-#### Why did it happen?  
-#### How to prevent it?  
-#### Likelihood of recurrence  
-#### Action if it happens again
+**Cause:**  
+- Rigid adherence to the original iteration plan, even when changes were clearly beneficial  
+
+**Prevention:**  
+- Treat initial iteration plans as flexible outlines  
+- Encourage iteration adjustments based on ongoing development needs  
+
+**Likelihood of Recurrence:**  
+- Moderate to high  
+
+**Contingency:**  
+- Review and revise iteration plans earlier when practical issues arise  
+

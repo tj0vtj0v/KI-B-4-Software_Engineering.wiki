@@ -103,11 +103,8 @@ These functionalities represent essential subsystems necessary for implementing 
 - **REQ-2.2.3 Modularity**  
   Software components such as sensor drivers, actuator drivers, user interface, and safety logic must be modularized and separated via a hardware abstraction layer.
 
-- **REQ-2.2.4 Portability**  
-  Software shall run on at least two hardware platforms with minimal modification.
+- **REQ-2.2.4 Reusability**  
+  If possible already existing modules shall be used.
 
-- **REQ-2.2.5 Reusability**  
-  APIs shall support adding new programs and sensors with minimal changes.
-
-- **REQ-2.2.6 Agile Iteration Support**  
+- **REQ-2.2.5 Agile Iteration Support**  
   Development follows sprint cycles with backlog refinement, sprint reviews, and delivery of vertical slices.

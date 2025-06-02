@@ -32,7 +32,8 @@ Main System Loop with Error Handling
 - REQ-2.1.2
 - REQ-2.2.2
 - REQ-2.2.3
-- REQ-2.2.6
+- REQ-2.2.4
+- REQ-2.2.5
 
 ---
 

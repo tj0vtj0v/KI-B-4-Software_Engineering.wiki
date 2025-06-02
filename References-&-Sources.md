@@ -10,8 +10,8 @@ The following sources were referenced throughout the project:
 
 Additionally, the following websites were consulted:
 
-- [https://www.hea.de](https://www.hea.de)
-- ... *(additional links can be added as needed)*
+- [https://www.hea.de](https://www.hea.de/fachwissen/mikrowellen/aufbau-und-funktion)
+- [https://www.quora.com](https://www.quora.com/How-does-a-microwave-oven-control-the-high-magnetron-voltage)
 
 ## Tools
 

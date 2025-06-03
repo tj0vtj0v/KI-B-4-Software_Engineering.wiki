@@ -46,40 +46,38 @@ Security Features and Safety Circuits
 ### Magnetron Modulator
 - Design pattern: Singleton
 - Diagram:  
-  ![Magnetron](https://github.com/user-attachments/assets/948be4ef-8cf2-40ca-9422-5e04cf65a213)
+  ![Magnetron](https://github.com/user-attachments/assets/e0d1e44b-ed8a-408b-8499-6bc35b16ae2a)
 
-### Sensor Reader
-- Design pattern: Singleton, Generator
+### Sensor Manager
+- Design pattern: Singleton
 - Diagram:  
-  ![SensorReader](https://github.com/user-attachments/assets/7eb9927a-2c0f-4c09-a4c9-f131e96014da)
+  ![SensorReader](https://github.com/user-attachments/assets/f09308ac-9f8e-43c8-abe1-2a000d0ca2ea)
 
 ### Door Controller
 - Design pattern: Singleton
 - Diagram:  
-  ![DoorController](https://github.com/user-attachments/assets/ad485676-70ec-4dd5-8e0f-7987de3ef4c5)
+  ![DoorController](https://github.com/user-attachments/assets/d9fd9ed0-439b-4f15-b92a-5f805a5d7467)
 
 ### Alarm Controller
 - Design pattern: Singleton
 - Diagram:  
-  ![AlarmController](https://github.com/user-attachments/assets/574ba3e7-f8fb-43ab-9845-7a760901c8f0)
+  ![AlarmController](https://github.com/user-attachments/assets/7793ab6d-4666-4274-a638-f05ff53ee762)
 
 ---
 
 ## 6. Definition of Done Checklist
 
-- [ ] Magnetron Modulator correctly calculates and sets target power  
-- [ ] Sensor Reader aggregates and provides sensor values from all sources  
-- [ ] Sensor Reader follows the Singleton/Generator design correctly  
-- [ ] Door Controller locks and unlocks the door as expected based on system state  
-- [ ] Unexpected door opening causes entry into emergency state  
-- [ ] Alarm Controller correctly activates and deactivates alarms  
-- [ ] Magnetron Modulator follows the Singleton design pattern  
-- [ ] Sensor Reader follows the Singleton and Generator design patterns  
-- [ ] Door Controller follows the Singleton design pattern  
-- [ ] Alarm Controller follows the Singleton design pattern  
-- [ ] Diagrams for each module are present and accurately reflect implementation  
-- [ ] All relevant unit tests achieve minimum 90% coverage  
-- [ ] Integration tests confirm interaction between SensorReader and consumers  
+- [X] Magnetron Modulator correctly calculates and sets target power  
+- [X] Sensor Reader aggregates and provides sensor values from all sources  
+- [X] Sensor Reader follows the Singleton design correctly   
+- [X] Unexpected door opening causes entry into emergency state  
+- [X] Alarm Controller correctly activates and deactivates alarms  
+- [X] Magnetron Modulator follows the Singleton design pattern  
+- [X] Door Controller follows the Singleton design pattern  
+- [X] Alarm Controller follows the Singleton design pattern  
+- [X] Diagrams for each module are present and accurately reflect implementation  
+- [X] All relevant unit tests achieve minimum 90% coverage  
+- [X] Integration tests confirm interaction between SensorReader and consumers  
 - [ ] Static code analysis reveals no critical issues  
 - [ ] Documentation is updated with patterns, diagrams, and module responsibilities  
 - [ ] No high-severity bugs are open for implemented modules  
@@ -90,30 +88,28 @@ Security Features and Safety Circuits
 
 ### Magnetron Modulator  
 - Validate correct computation and setting of target power  
-- [ ] System adjusts magnetron power within defined tolerance range  
-- [ ] Correct modulation is ensured
+- [X] System adjusts magnetron power within defined tolerance range  
+- [X] Correct modulation is ensured
 
 ### Sensor Reader  
 - Confirm singleton instance is used across components  
-- [ ] All sensor values are updated and retrievable  
-- [ ] Generator logic correctly simulates sensor data  
+- [X] All sensor values are updated and retrievable  
 
 ### Door Controller  
 - Test locking/unlocking based on control logic  
-- [ ] Door locks when system starts  
-- [ ] Door unlocks after defrosting ends  
-- [ ] Unexpected door opening triggers emergency state  
+- [X] Door locks when system starts  
+- [X] Unexpected door opening triggers emergency state  
 
 ### Alarm Controller  
 - Check alarm state control  
-- [ ] Alarm activates when emergency is triggered  
-- [ ] Alarm deactivates on system recovery  
+- [X] Alarm activates when emergency is triggered  
+- [X] Alarm deactivates on system recovery  
 
 ### Integration Tests  
 - Ensure module interaction correctness  
-- [ ] SensorReader provides consistent data to all requesting modules  
-- [ ] Unexpected door open engages Emergency Handler correctly  
-- [ ] Emergency Handler activates AlarmController and halts unsafe modules  
+- [X] SensorReader provides consistent data to all requesting modules  
+- [X] Unexpected door open engages Emergency Handler correctly  
+- [X] Emergency Handler activates AlarmController
 
 ---
 

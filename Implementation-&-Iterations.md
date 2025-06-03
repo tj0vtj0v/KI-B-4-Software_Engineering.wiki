@@ -18,7 +18,10 @@ The implementation process is organized into three primary phases:
 ---
 
 ## Iteration Summaries
+### [Iteration 1: Development of a Robust Main System Loop](https://github.com/tj0vtj0v/KI-B-4-Software_Engineering/wiki/Iteration-1-%E2%80%90-Main-Control)  
+Goal: Implement a stable and continuous main loop that coordinates system components and handles errors effectively  
+Outcome: Main loop, emergency handler, and logger were successfully implemented
 
-### [Iteration 1: Development of a Robust Main System Loop](https://github.com/tj0vtj0v/KI-B-4-Software_Engineering/wiki/Iteration-1-%E2%80%90-Main-Control)
-- **Goal:** Implement a stable and continuous main loop that coordinates system components and handles errors effectively  
-- **Outcome:**  
+### [Iteration 2: Integration of Safety Features and Control Modules](https://github.com/tj0vtj0v/KI-B-4-Software_Engineering/wiki/Iteration-2-%E2%80%90-Safety)  
+Goal: Implement core safety features, including door interlocks and overheating prevention, and integrate key controllers such as magnetron, door, and alarm  
+Outcome:  

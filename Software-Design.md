@@ -49,3 +49,52 @@ This structure combines the Facade and Singleton patterns to provide modular, co
 Below is the UML diagram illustrating the Logger modules and their relationships.
 
 ![Logger](https://github.com/user-attachments/assets/0d24ed55-8290-448e-924b-8ed212e3a2d2)
+
+---
+
+### Magnetron Modulator
+
+The **Magnetron Modulator** is implemented as a Singleton to ensure only one instance controls the magnetron, maintaining consistent power modulation.
+
+- **MagnetronModulator:** Central control for activation cycles based on target power share. Manages modulation, calculates power share, evaluates hazards, stores states in `MagnetronRingbuffer`, and controls hardware.
+- **MagnetronRingbuffer:** Specialized circular buffer storing on/off states, calculating current power share.
+- **Ringbuffer:** Generic fixed-size queue for managing entries.
+- **Magnetron:** Hardware abstraction with methods to turn magnetron on/off.
+
+This class diagram for the Magnetron Modulator illustrates the structure.
+
+---
+
+### Sensor Manager
+
+The **Sensor Manager** (or Sensor Reader) is a Singleton providing unified access to all sensor data.
+
+- Aggregates multiple sensor types (`SimulationSensor<Type>` subclasses).
+- Provides methods: `reset()`, `update()`, `get()`.
+- Ensures consistent sensor data across the system.
+
+The Sensor Manager diagram highlights the Singleton `SensorManager` aggregating data from multiple sensors.
+
+---
+
+### Door Controller
+
+The **Door Controller** uses the Singleton pattern for centralized door and lock management.
+
+- **DoorController:** Logic unit receiving commands, deciding lock/unlock, monitoring unauthorized changes, triggering emergencies.
+- **Door:** Hardware abstraction for door state changes and status reporting.
+
+The diagram shows the `DoorController` Singleton managing door state and commands while interfacing with the `Door` hardware abstraction.
+
+---
+
+### Alarm Controller (Revised to match Door Controller design)
+
+The **Alarm Controller** is designed similarly to the Door Controller, using Singleton for centralized alarm management and clear hardware abstraction.
+
+- **AlarmController:** Logic unit controlling alarm state. It activates alarms upon emergency triggers, silences/reset alarms when cleared, and monitors alarm status. It receives commands from the Emergency Handler and sends status updates to the Logger.
+- **Alarm:** Hardware abstraction class representing the physical alarm device. It exposes methods to activate, silence, and reset the alarm, reporting its status back to the `AlarmController`.
+
+This separation supports simulation, testing, and hardware abstraction, ensuring consistent, traceable alarm management.
+
+The Alarm Controller class diagram models the Singleton `AlarmController` managing alarm logic, linked to the `Alarm` hardware abstraction.

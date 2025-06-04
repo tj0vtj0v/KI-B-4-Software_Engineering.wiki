@@ -9,7 +9,7 @@ Security Features and Safety Circuits
 
 ## 2. Duration  
 - **Start Date:** 02.05.2025
-- **End Date:** DD.MM.YYYY  
+- **End Date:** 04.05.2025
 
 ---
 
@@ -24,6 +24,7 @@ Security Features and Safety Circuits
 - REQ-1.1.1
 - REQ-1.1.2
 - REQ-1.1.4
+- REQ-1.1.5
 - REQ-1.2.3
 - REQ-1.2.4
 - REQ-1.2.6

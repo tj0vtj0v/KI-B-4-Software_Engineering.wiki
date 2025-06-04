@@ -63,6 +63,8 @@ The **Magnetron Modulator** is implemented as a Singleton to ensure only one ins
 
 This class diagram for the Magnetron Modulator illustrates the structure.
 
+![Magnetron](https://github.com/user-attachments/assets/76ce9988-2fe9-4ec3-8be3-7bdef23a2488)
+
 ---
 
 ### Sensor Manager
@@ -75,6 +77,8 @@ The **Sensor Manager** (or Sensor Reader) is a Singleton providing unified acces
 
 The Sensor Manager diagram highlights the Singleton `SensorManager` aggregating data from multiple sensors.
 
+![SensorReader](https://github.com/user-attachments/assets/51e73c37-5060-4a4e-ada5-3b46720f86ef)
+
 ---
 
 ### Door Controller
@@ -85,6 +89,8 @@ The **Door Controller** uses the Singleton pattern for centralized door and lock
 - **Door:** Hardware abstraction for door state changes and status reporting.
 
 The diagram shows the `DoorController` Singleton managing door state and commands while interfacing with the `Door` hardware abstraction.
+
+![DoorController](https://github.com/user-attachments/assets/9f45b6b4-5f49-47c0-899b-a9368ece8d31)
 
 ---
 
@@ -98,3 +104,5 @@ The **Alarm Controller** is designed similarly to the Door Controller, using Sin
 This separation supports simulation, testing, and hardware abstraction, ensuring consistent, traceable alarm management.
 
 The Alarm Controller class diagram models the Singleton `AlarmController` managing alarm logic, linked to the `Alarm` hardware abstraction.
+
+![AlarmController](https://github.com/user-attachments/assets/45e32126-9854-4cdd-bebe-62bba3dee79b)

@@ -7,20 +7,25 @@ Security Features and Safety Circuits
 
 ---
 
-## 2. Duration  
+## 2. Iteration Deliverable
+[Iteration 2 finished (v_0.2)](https://github.com/tj0vtj0v/KI-B-4-Software_Engineering/releases/tag/v_0.2)
+
+---
+
+## 3. Duration  
 - **Start Date:** 02.05.2025
 - **End Date:** 04.05.2025
 
 ---
 
-## 3. Addressed Issues
+## 4. Addressed Issues
 - [#16](https://github.com/tj0vtj0v/KI-B-4-Software_Engineering/issues/16)  
 - [#17](https://github.com/tj0vtj0v/KI-B-4-Software_Engineering/issues/17)  
 - [#18](https://github.com/tj0vtj0v/KI-B-4-Software_Engineering/issues/18)  
 
 ---
 
-## 4. Selected Requirements  
+## 5. Selected Requirements  
 
 **Functional Requirements:**  
 - REQ-1.1.1
@@ -43,7 +48,7 @@ Security Features and Safety Circuits
 
 ---
 
-## 5. Detailed Design Notes  
+## 6. Detailed Design Notes  
 
 ### Magnetron Modulator
 - Design pattern: Singleton
@@ -67,7 +72,7 @@ Security Features and Safety Circuits
 
 ---
 
-## 6. Definition of Done Checklist
+## 7. Definition of Done Checklist
 
 - [X] Magnetron Modulator correctly calculates and sets target power  
 - [X] Sensor Reader aggregates and provides sensor values from all sources  
@@ -86,7 +91,7 @@ Security Features and Safety Circuits
 
 ---
 
-## 7. Test Objective
+## 8. Test Objective
 
 ### Magnetron Modulator  
 - Validate correct computation and setting of target power  
@@ -115,7 +120,7 @@ Security Features and Safety Circuits
 
 ---
 
-## 8. Implementation Summary  
+## 9. Implementation Summary  
 
 - Commit `3f5a0f4`: [Refactor: Update directory structure for clarity and modularity](https://github.com/tj0vtj0v/KI-B-4-Software_Engineering/commit/3f5a0f4c916aace217098b396cb2e75ad1d886d5)  
 - Commit `75e139a`: [Add initial test stubs for planned component implementations](https://github.com/tj0vtj0v/KI-B-4-Software_Engineering/commit/75e139a0a111571eab375264e55b2993610986b1)  
@@ -124,11 +129,12 @@ Security Features and Safety Circuits
 - Commit `e239516`: [Refactor: Align legacy components with updated architecture](https://github.com/tj0vtj0v/KI-B-4-Software_Engineering/commit/e2395164606c167216b420c93b80f236bc8fae61)  
 - Commit `69494a7`: [Update legacy tests to match refactored components](https://github.com/tj0vtj0v/KI-B-4-Software_Engineering/commit/69494a777b830ca2faf09e91090f4cc2e4c3c6c8)  
 - Commit `e3a46da`, `ce7f5cd`, `44bdd97`, `5c6b5ad`: Minor improvements and documentation updates
+
 - Pull Request #19: [Merge Safety features into main](https://github.com/tj0vtj0v/KI-B-4-Software_Engineering/pull/19)  
 
 ---
 
-## 9. Lessons Learned  
+## 10. Lessons Learned  
 
 ### Successes  
 - Significant portion of functionality implemented successfully  
@@ -141,7 +147,7 @@ Security Features and Safety Circuits
 
 ---
 
-## 10. Improvement Plan  
+## 11. Improvement Plan  
 
 ### Prioritization Alignment  
 
@@ -157,8 +163,6 @@ Security Features and Safety Circuits
 
 **Contingency:**  
 - Schedule priority review checkpoints with peers during iteration planning  
-
----
 
 ### Iteration Estimation  
 

@@ -1,4 +1,4 @@
-# Sprint Retrospective DD.MM.YYYY
+# Sprint Retrospective 04.06.2025
 
 ---
 
@@ -14,7 +14,9 @@ Security Features and Safety Circuits
 ---
 
 ## 3. Addressed Issues
-- [#<issue-number>](https://github.com/tj0vtj0v/KI-B-4-Software_Engineering/issues/<issue-number>)  
+- [#16](https://github.com/tj0vtj0v/KI-B-4-Software_Engineering/issues/16)  
+- [#17](https://github.com/tj0vtj0v/KI-B-4-Software_Engineering/issues/17)  
+- [#18](https://github.com/tj0vtj0v/KI-B-4-Software_Engineering/issues/18)  
 
 ---
 
@@ -39,7 +41,6 @@ Security Features and Safety Circuits
 - REQ-2.2.4
 - REQ-2.2.5
 
-
 ---
 
 ## 5. Detailed Design Notes  
@@ -50,7 +51,7 @@ Security Features and Safety Circuits
   ![Magnetron](https://github.com/user-attachments/assets/e0d1e44b-ed8a-408b-8499-6bc35b16ae2a)
 
 ### Sensor Manager
-- Design pattern: Singleton
+- Design pattern: Singleton / Proxy
 - Diagram:  
   ![SensorReader](https://github.com/user-attachments/assets/f09308ac-9f8e-43c8-abe1-2a000d0ca2ea)
 
@@ -79,9 +80,9 @@ Security Features and Safety Circuits
 - [X] Diagrams for each module are present and accurately reflect implementation  
 - [X] All relevant unit tests achieve minimum 90% coverage  
 - [X] Integration tests confirm interaction between SensorReader and consumers  
-- [ ] Static code analysis reveals no critical issues  
-- [ ] Documentation is updated with patterns, diagrams, and module responsibilities  
-- [ ] No high-severity bugs are open for implemented modules  
+- [X] Static code analysis reveals no critical issues  
+- [X] Documentation is updated with patterns, diagrams, and module responsibilities  
+- [X] No high-severity bugs are open for implemented modules  
 
 ---
 
@@ -114,36 +115,62 @@ Security Features and Safety Circuits
 
 ---
 
-
 ## 8. Implementation Summary  
 
-- Commit `short_hash`: [What was done](https://github.com/tj0vtj0v/KI-B-4-Software_Engineering/commit/long_hash)  
-- Pull Request #pr_number: [What was done](https://github.com/tj0vtj0v/KI-B-4-Software_Engineering/pull/pr_number)  
+- Commit `3f5a0f4`: [Refactor: Update directory structure for clarity and modularity](https://github.com/tj0vtj0v/KI-B-4-Software_Engineering/commit/3f5a0f4c916aace217098b396cb2e75ad1d886d5)  
+- Commit `75e139a`: [Add initial test stubs for planned component implementations](https://github.com/tj0vtj0v/KI-B-4-Software_Engineering/commit/75e139a0a111571eab375264e55b2993610986b1)  
+- Commit `b79bac8`: [Implement SensorManager and associated simulation sensors](https://github.com/tj0vtj0v/KI-B-4-Software_Engineering/commit/b79bac8efe984be8ead43dcd8c78397599816cdc)  
+- Commit `67e6cc6`: [Add core logic for newly introduced components](https://github.com/tj0vtj0v/KI-B-4-Software_Engineering/commit/67e6cc62c52553b2192fef0d1a6c11b1a42d7887)  
+- Commit `e239516`: [Refactor: Align legacy components with updated architecture](https://github.com/tj0vtj0v/KI-B-4-Software_Engineering/commit/e2395164606c167216b420c93b80f236bc8fae61)  
+- Commit `69494a7`: [Update legacy tests to match refactored components](https://github.com/tj0vtj0v/KI-B-4-Software_Engineering/commit/69494a777b830ca2faf09e91090f4cc2e4c3c6c8)  
+- Commit `e3a46da`, `ce7f5cd`, `44bdd97`, `5c6b5ad`: Minor improvements and documentation updates
+- Pull Request #19: [Merge Safety features into main](https://github.com/tj0vtj0v/KI-B-4-Software_Engineering/pull/19)  
 
 ---
 
 ## 9. Lessons Learned  
 
 ### Successes  
--
+- Significant portion of functionality implemented successfully  
+- Remaining components designed for seamless integration  
+- Comprehensive test coverage achieved  
 
 ### Challenges  
-- Planning issue if safety features are more important or the program control (first mismatched the traceability priorities)
+- Initial misalignment in prioritizing safety features versus program control affected planning  
+- Underestimation of effort and time required to complete the iteration  
 
 ---
 
 ## 10. Improvement Plan  
 
-### Challenge
+### Prioritization Alignment  
 
 **Cause:**  
-- 
+- Conflicting interpretations of requirement priorities between safety and program control  
 
 **Prevention:**  
-- 
+- Clarify and document priority hierarchy at project outset  
+- Base planning primarily on the Traceability Matrix priorities  
 
 **Likelihood of Recurrence:**  
-- 
+- Moderate  
 
 **Contingency:**  
-- 
+- Schedule priority review checkpoints with peers during iteration planning  
+
+---
+
+### Iteration Estimation  
+
+**Cause:**  
+- Inaccurate estimation of workload and time needed for tasks  
+
+**Prevention:**  
+- Implement more detailed task breakdowns and continuous time tracking  
+- Plan shorter, more manageable iterations  
+
+**Likelihood of Recurrence:**  
+- Moderate  
+
+**Contingency:**  
+- Proactively reassess iteration scope and reduce it if necessary  

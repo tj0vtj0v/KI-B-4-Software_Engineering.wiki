@@ -7,20 +7,25 @@ Main System Loop with Error Handling
 
 ---
 
-## 2. Duration  
+## 2. Iteration Deliverable
+[Interation 1 finished (v_0.1)](https://github.com/tj0vtj0v/KI-B-4-Software_Engineering/releases/tag/v_0.1)
+
+---
+
+## 3. Duration  
 - **Start Date:** 30.05.2025  
 - **End Date:** 31.05.2025 
 
 ---
 
-## 3. Addressed Issue  
+## 4. Addressed Issue  
 - [#9](https://github.com/tj0vtj0v/KI-B-4-Software_Engineering/issues/9)  
 - [#10](https://github.com/tj0vtj0v/KI-B-4-Software_Engineering/issues/10)  
 - [#11](https://github.com/tj0vtj0v/KI-B-4-Software_Engineering/issues/11)  
 
 ---
 
-## 4. Selected Requirements  
+## 5. Selected Requirements  
 
 **Functional Requirements:**  
 - REQ-1.2.1
@@ -37,7 +42,7 @@ Main System Loop with Error Handling
 
 ---
 
-## 5. Detailed Design Notes  
+## 6. Detailed Design Notes  
 
 ### System Control  
 - Design pattern: State Machine  
@@ -58,7 +63,7 @@ Main System Loop with Error Handling
 
 ---
 
-## 6. Definition of Done Checklist  
+## 7. Definition of Done Checklist  
 
 - [x] The main loop can be executed with mocked submodules to simulate system behavior  
 - [x] The main loop correctly handles mock exceptions without crashing  
@@ -76,7 +81,7 @@ Main System Loop with Error Handling
 
 ---
 
-## 7. Test Objective  
+## 8. Test Objective  
 
 ### System Control 
 - Verify the main loop runs continuously without unexpected termination  
@@ -89,13 +94,11 @@ Main System Loop with Error Handling
 - [x] Emergency Handler isolates errors and prevents system-wide failure  
 - [x] Emergency Handler triggers appropriate recovery or fallback mechanisms  
 
-
 ### Logger
 - Ensure logger is a singleton per service name  
 - [x] Logger returns the same instance for identical service names
 - [x] Logger outputs messages with correct format including service name and message  
 - [x] Logger allows dynamic change of log level at runtime and reflects it correctly  
-
 
 ### Integration Tests  
 - Validate communication between main loop, emergency handler, and submodules  
@@ -115,9 +118,9 @@ Main System Loop with Error Handling
 
 - Pull Request `#12`: [Merge Final Main Loop into main](https://github.com/tj0vtj0v/KI-B-4-Software_Engineering/pull/12)  
 
-
 ---
-## 9. Lessons Learned
+
+## 10. Lessons Learned
 
 ### Successes  
 - Efficient and rapid implementation of all three modules thanks to thorough upfront planning  
@@ -129,7 +132,7 @@ Main System Loop with Error Handling
 
 ---
 
-## 10. Improvement Plan
+## 11. Improvement Plan
 
 ### Dependency Injection  
 
@@ -144,8 +147,6 @@ Main System Loop with Error Handling
 
 **Contingency:**  
 - Update and enforce development guidelines if the issue reappears  
-
----
 
 ### Mocking Simple Modules  
 

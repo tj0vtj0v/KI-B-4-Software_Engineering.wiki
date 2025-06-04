@@ -113,7 +113,7 @@ Main System Loop with Error Handling
 - Commit `7f32d97`: [Update Diagrams and Documentation Assets](https://github.com/tj0vtj0v/KI-B-4-Software_Engineering/commit/7f32d97046956e5055598537c020709c3b1e5d2c)  
 - Commits `2315f2c`, `5177bb3`, `438bedf`, `852134b`: Apply Minor Code and Documentation Updates
 
-- Pull Request `#12`: [Merge Final Main Loop into `main`](https://github.com/tj0vtj0v/KI-B-4-Software_Engineering/pull/12)  
+- Pull Request `#12`: [Merge Final Main Loop into main](https://github.com/tj0vtj0v/KI-B-4-Software_Engineering/pull/12)  
 
 
 ---

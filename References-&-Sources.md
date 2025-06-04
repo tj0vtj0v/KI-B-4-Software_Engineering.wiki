@@ -12,6 +12,7 @@ Additionally, the following websites were consulted:
 
 - [https://www.hea.de](https://www.hea.de/fachwissen/mikrowellen/aufbau-und-funktion)
 - [https://www.quora.com](https://www.quora.com/How-does-a-microwave-oven-control-the-high-magnetron-voltage)
+- [https://www.quora.com](https://www.quora.com/Why-do-microwave-ovens-set-to-low-cycles-high-or-off-in-intervals-instead-of-steadily-using-lower-constant-power)
 
 ## Tools
 

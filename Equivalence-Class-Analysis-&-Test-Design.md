@@ -1,3 +1,5 @@
+# Function: src.components.cooling.CoolingFanController.magnetron_temp_to_power_share
+
 ## Function Overview
 
 The method:

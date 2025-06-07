@@ -56,7 +56,7 @@ Security Features and Safety Circuits
   ![Magnetron](https://github.com/user-attachments/assets/e0d1e44b-ed8a-408b-8499-6bc35b16ae2a)
 
 ### Sensor Manager
-- Design pattern: Singleton / Proxy
+- Design pattern: Singleton
 - Diagram:  
   ![SensorReader](https://github.com/user-attachments/assets/f09308ac-9f8e-43c8-abe1-2a000d0ca2ea)
 

@@ -106,3 +106,24 @@ This separation supports simulation, testing, and hardware abstraction, ensuring
 The Alarm Controller class diagram models the Singleton `AlarmController` managing alarm logic, linked to the `Alarm` hardware abstraction.
 
 ![AlarmController](https://github.com/user-attachments/assets/45e32126-9854-4cdd-bebe-62bba3dee79b)
+
+---
+
+### Program Controller
+
+---
+
+### Cooling Fan 
+[Test Design](https://github.com/tj0vtj0v/KI-B-4-Software_Engineering/wiki/Equivalence-Class-Analysis-&-Test-Design)
+
+---
+
+### Reflector
+
+---
+
+### Turntable
+
+---
+
+###

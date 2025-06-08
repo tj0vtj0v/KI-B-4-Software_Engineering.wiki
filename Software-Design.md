@@ -114,7 +114,7 @@ The Alarm Controller class diagram models the Singleton `AlarmController` managi
 ---
 
 ### Cooling Fan 
-[Test Design](https://github.com/tj0vtj0v/KI-B-4-Software_Engineering/wiki/Equivalence-Class-Analysis-&-Test-Design)
+[Test Design](https://github.com/tj0vtj0v/KI-B-4-Software_Engineering/wiki/Test-Design)
 
 ---
 

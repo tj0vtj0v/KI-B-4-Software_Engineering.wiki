@@ -23,6 +23,8 @@ Testing is structured around three core categories:
 
 All tests are written using `pytest` and are executed automatically within the CI pipeline.  
 
+ Here is detailed information about the specific [Test Design](https://github.com/tj0vtj0v/KI-B-4-Software_Engineering/wiki/Test-Design).
+
 ## Quality Assurance Measures
 
 To uphold high standards of code quality and maintainability, the project employs:

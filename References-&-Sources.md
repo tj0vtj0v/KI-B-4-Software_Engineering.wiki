@@ -13,6 +13,7 @@ Additionally, the following websites were consulted:
 - [https://www.hea.de](https://www.hea.de/fachwissen/mikrowellen/aufbau-und-funktion)
 - [https://www.quora.com](https://www.quora.com/How-does-a-microwave-oven-control-the-high-magnetron-voltage)
 - [https://www.quora.com](https://www.quora.com/Why-do-microwave-ovens-set-to-low-cycles-high-or-off-in-intervals-instead-of-steadily-using-lower-constant-power)
+- [https://www.hoover-home.com](https://www.hoover-home.com/en_GB/blog/tips-to-defrosting-with-the-microwave-oven)
 
 ## Tools
 
@@ -25,7 +26,7 @@ The project was developed and maintained using the following tools:
 - **Project Management**: GitHub Projects
 - **CI/CD**: GitHub Actions (for testing, linting, and coverage enforcement)
 - **Diagrams**: [Plantuml](https://www.plantuml.com)
-- **Writing Assistance**: ChatGPT
+- **Writing Assistance**: ChatGPT, Deepseek
 - **Coding Assistance**: GitHub Copilot
 
 ## AI Usage

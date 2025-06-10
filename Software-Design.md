@@ -52,7 +52,7 @@ Below is the UML diagram illustrating the Logger modules and their relationships
 
 ---
 
-### Magnetron Modulator
+## Magnetron Modulator
 
 The **Magnetron Modulator** is implemented as a Singleton to ensure only one instance controls the magnetron, maintaining consistent power modulation.
 
@@ -67,7 +67,7 @@ This class diagram for the Magnetron Modulator illustrates the structure.
 
 ---
 
-### Sensor Manager
+## Sensor Manager
 
 The **Sensor Manager** (or Sensor Reader) is a Singleton providing unified access to all sensor data.
 
@@ -81,7 +81,7 @@ The Sensor Manager diagram highlights the Singleton `SensorManager` aggregating 
 
 ---
 
-### Door Controller
+## Door Controller
 
 The **Door Controller** uses the Singleton pattern for centralized door and lock management.
 
@@ -94,7 +94,7 @@ The diagram shows the `DoorController` Singleton managing door state and command
 
 ---
 
-### Alarm Controller (Revised to match Door Controller design)
+## Alarm Controller (Revised to match Door Controller design)
 
 The **Alarm Controller** is designed similarly to the Door Controller, using Singleton for centralized alarm management and clear hardware abstraction.
 
@@ -109,7 +109,7 @@ The Alarm Controller class diagram models the Singleton `AlarmController` managi
 
 ---
 
-### Program Controller
+## Program Controller
 
 The Program Controller orchestrates the execution of cooking programs, handling commands such as start, pause, stop, and abort.
 It is designed using the Strategy pattern, enabling dynamic selection and switching between various execution algorithms. This modular architecture improves flexibility and makes it easy to introduce new programs without altering the controller itself.
@@ -121,7 +121,7 @@ Program transitions follow defined states to ensure synchronized control of exec
 
 ---
 
-### Cooling Fan
+## Cooling Fan
 
 The Cooling Fan Controller manages thermal regulation by adjusting fan operation based on system temperature and magnetron status.
 Implemented as a Singleton, it activates the fan when the temperature exceeds 50 °C or the magnetron is running.
@@ -133,7 +133,7 @@ This loop ensures active cooling during operation and automatically reduces spee
 
 ---
 
-### Reflector
+## Reflector
 
 The Reflector Controller controls the reflector arm to ensure even microwave distribution throughout the oven cavity.
 Using the Singleton pattern, it provides a centralized control mechanism that executes oscillation at a fixed frequency, as dictated by the active cooking program.
@@ -143,7 +143,7 @@ This consistent movement improves heating uniformity and overall cooking quality
 
 ---
 
-### Turntable
+## Turntable
 
 The Turntable Controller adjusts the rotation speed of the turntable, ranging from 0 to 5 rpm, based on the program’s needs.
 Also implemented as a Singleton, it ensures stable, smooth rotation to promote uniform heating and reduce component wear.

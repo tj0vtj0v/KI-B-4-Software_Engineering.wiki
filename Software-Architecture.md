@@ -34,7 +34,7 @@ A diagram illustrating the architecture with all its submodules is provided belo
 
 ---
 
-## 3. Interfaces of Components
+## 3. Planned Interfaces of Components
 
 Each software component defines a clear external interface for safe and predictable interaction. Below is a breakdown of each module, detailing what can be retrieved (get) and what can be controlled (set), along with their internal procedures:
 

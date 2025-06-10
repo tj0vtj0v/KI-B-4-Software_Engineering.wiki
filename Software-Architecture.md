@@ -4,7 +4,7 @@ The microwave defrosting program follows a modular architecture, where each func
 
 A diagram illustrating the architecture with all its submodules is provided below:
 
-![Architecture](https://github.com/user-attachments/assets/85ec52a0-d6c4-40c6-ba30-ed115cc8b0ec)
+![Architecture](https://github.com/user-attachments/assets/e2e80ef2-fc6a-4849-a017-9621f613988d)
 
 ---
 

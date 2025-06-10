@@ -111,19 +111,42 @@ The Alarm Controller class diagram models the Singleton `AlarmController` managi
 
 ### Program Controller
 
+The Program Controller orchestrates the execution of cooking programs, handling commands such as start, pause, stop, and abort.
+It is designed using the Strategy pattern, enabling dynamic selection and switching between various execution algorithms. This modular architecture improves flexibility and makes it easy to introduce new programs without altering the controller itself.
+
+The core class ProgramController delegates behavior to a Program interface. Concrete implementations, such as DefrostingProgram, encapsulate logic like temperature profiles, timing, and component coordination.
+Program transitions follow defined states to ensure synchronized control of execution components, including the magnetron, fan, turntable, and reflector.
+
+![ProgramController](https://github.com/user-attachments/assets/6ff01d9e-7f61-4e86-afaa-7ade9856951f)
+
 ---
 
-### Cooling Fan 
-[Test Design](https://github.com/tj0vtj0v/KI-B-4-Software_Engineering/wiki/Test-Design)
+### Cooling Fan
+
+The Cooling Fan Controller manages thermal regulation by adjusting fan operation based on system temperature and magnetron status.
+Implemented as a Singleton, it activates the fan when the temperature exceeds 50 °C or the magnetron is running.
+
+The controller features a dedicated control loop that autonomously regulates fan speed using real-time temperature feedback.
+This loop ensures active cooling during operation and automatically reduces speed after magnetron shutdown—only stopping when safe temperature levels are reached, maintaining thermal safety without external commands.
+
+![CoolingFan](https://github.com/user-attachments/assets/9c8d1bdf-7387-4d60-aec3-618497f7269b)
 
 ---
 
 ### Reflector
 
+The Reflector Controller controls the reflector arm to ensure even microwave distribution throughout the oven cavity.
+Using the Singleton pattern, it provides a centralized control mechanism that executes oscillation at a fixed frequency, as dictated by the active cooking program.
+This consistent movement improves heating uniformity and overall cooking quality.
+
+![Reflector](https://github.com/user-attachments/assets/884f6ae5-35f6-4682-8e95-a6faeeac26cd)
+
 ---
 
 ### Turntable
 
----
+The Turntable Controller adjusts the rotation speed of the turntable, ranging from 0 to 5 rpm, based on the program’s needs.
+Also implemented as a Singleton, it ensures stable, smooth rotation to promote uniform heating and reduce component wear.
+It interfaces directly with motor control logic to apply program-specific rotation profiles reliably.
 
-###
+![Turntable](https://github.com/user-attachments/assets/dda5a027-944f-433a-bcff-dad72e58f477)

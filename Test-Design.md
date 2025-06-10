@@ -18,6 +18,8 @@ The main technique used is **equivalence class partitioning**, which divides inp
 
 ## `magnetron_temp_to_power_share`
 
+Located in class [CoolingFanController](https://github.com/tj0vtj0v/KI-B-4-Software_Engineering/tree/main/src/components/cooling/CoolingFanController.py).
+
 The function `magnetron_temp_to_power_share` calculates the power share of a magnetron based on its temperature input. Because it performs piecewise linear calculations depending on temperature ranges, it is well-suited for black-box equivalence class testing.
 
 ### Function Overview

@@ -23,9 +23,9 @@ Goal: Implement a stable and continuous main loop that coordinates system compon
 Outcome: Main loop, emergency handler, and logger were successfully implemented
 
 ### [Iteration 2: Integration of Safety Features and Control Modules](https://github.com/tj0vtj0v/KI-B-4-Software_Engineering/wiki/Iteration-2-%E2%80%90-Safety)  
-Goal: Implement core safety features, such as door interlocks and overheating prevention, and integrate essential control modules for the magnetron, door, and alarm.
+Goal: Implement core safety features, such as door interlocks and overheating prevention, and integrate essential control modules for the magnetron, door, and alarm.  
 Outcome: After an extensive development phase, all targeted safety features and control modules were successfully implemented and integrated.
 
 ### [Iteration 3: Implementation of Functional Components and Program Execution](https://github.com/tj0vtj0v/KI-B-4-Software_Engineering/wiki/Iteration-3-%E2%80%90-Program)
-Goal: Implement complete program execution with all functional components.
+Goal: Implement complete program execution with all functional components.  
 Outcome: All program components were successfully implemented using Strategy and Singleton patterns, enabling the full execution of a defrosting cycle.

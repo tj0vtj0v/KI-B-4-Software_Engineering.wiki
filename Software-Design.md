@@ -94,7 +94,7 @@ The diagram shows the `DoorController` Singleton managing door state and command
 
 ---
 
-## Alarm Controller (Revised to match Door Controller design)
+## Alarm Controller
 
 The **Alarm Controller** is designed similarly to the Door Controller, using Singleton for centralized alarm management and clear hardware abstraction.
 

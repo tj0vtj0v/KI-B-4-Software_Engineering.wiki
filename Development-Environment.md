@@ -58,13 +58,14 @@ This chapter outlines the tools, technologies, and processes selected to enable 
 This template must be used for every sprint retrospective:
 
 1. **Iteration Name:** Unique and descriptive title for the sprint  
-2. **Duration:** Start and end dates (DD.MM.YYYY)  
-3. **Addressed Issue(s):** Linked GitHub issue IDs  
-4. **Selected Requirements:** Functional and non-functional requirements implemented during the sprint  
-5. **Detailed Design Notes:** Implementation decisions, diagrams, and design patterns used  
-6. **Definition of Done Checklist:** Specific criteria that define when the sprint goals are considered complete  
-7. **Test Objective:** Covered test cases and edge conditions to validate functionality  
-8. **Implementation Summary:** Referenced commits and pull requests merged during the iteration  
+2. **Iteration Deliverable:** After each iteration, a version of the codebase is frozen as a release for traceability.  
+3. **Duration:** Start and end dates (DD.MM.YYYY)  
+4. **Addressed Issue(s):** Linked GitHub issue IDs  
+5. **Selected Requirements:** Functional and non-functional requirements implemented during the sprint  
+6. **Detailed Design Notes:** Implementation decisions, diagrams, and design patterns used  
+7. **Definition of Done Checklist:** Specific criteria that define when the sprint goals are considered complete  
+8. **Test Objective:** Covered test cases and edge conditions to validate functionality  
+9. **Implementation Summary:** Referenced commits and pull requests merged during the iteration  
 10. **Lessons Learned:** Brief insights on successful practices or encountered challenges  
 11. **Improvement Plan:** Actionable steps to optimize the next sprint  
 

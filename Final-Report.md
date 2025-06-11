@@ -24,6 +24,7 @@ The reviewer has access to all relevant project resources:
 - Wiki (requirements, architecture, design, iterations, testing): [GitHub Wiki](https://github.com/tj0vtj0v/KI-B-4-Software_Engineering/wiki)  
 - Project management board: [GitHub Projects](https://github.com/users/tj0vtj0v/projects/2)  
 - Test run documentation: [GitHub Actions](https://github.com/tj0vtj0v/KI-B-4-Software_Engineering/actions)  
+- Frozen Checkpoints: [GitHub Releases](https://github.com/tj0vtj0v/KI-B-4-Software_Engineering/releases)
 
 ### 3. Assignment–Implementation Mapping Questions
 

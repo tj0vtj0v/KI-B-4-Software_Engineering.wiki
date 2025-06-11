@@ -34,6 +34,8 @@ Each development cycle delivers specific backlog items that contribute to the co
 
 **Lessons Learned and Improvement**: After each sprint, review outcomes and challenges are captured and translated into actionable improvements for subsequent iterations.
 
+**Iteration Deliverable**: After each iteration, a version of the codebase is frozen as a release to ensure traceability.
+
 ---
 
 ## 3. Iteration Artifacts

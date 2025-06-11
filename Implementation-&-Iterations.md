@@ -29,3 +29,8 @@ Outcome: After an extensive development phase, all targeted safety features and 
 ### [Iteration 3: Implementation of Functional Components and Program Execution](https://github.com/tj0vtj0v/KI-B-4-Software_Engineering/wiki/Iteration-3-%E2%80%90-Program)
 Goal: Implement complete program execution with all functional components.  
 Outcome: All program components were successfully implemented using Strategy and Singleton patterns, enabling the full execution of a defrosting cycle.
+
+### [Iteration 4: User Interaction and Interior Lighting](https://github.com/tj0vtj0v/KI-B-4-Software_Engineering/wiki/Iteration-4-%E2%80%90-User-Interaction)
+
+Goal: Extend the system with user interaction features and interior lighting control.  
+Outcome:

@@ -16,7 +16,7 @@ The project focuses on five key part-functionalities:
 - Overheating prevention  
 - Power control (expanded to power and cooling control)  
 - Control of radiation distribution  
-- Interior lighting, replaced by an error alarming feature to notify users of faults or unsafe states  
+- Interior lighting  
 
 The reviewer has access to all relevant project resources:
 
@@ -26,7 +26,7 @@ The reviewer has access to all relevant project resources:
 - Test run documentation: [GitHub Actions](https://github.com/tj0vtj0v/KI-B-4-Software_Engineering/actions)  
 - Frozen Checkpoints: [GitHub Releases](https://github.com/tj0vtj0v/KI-B-4-Software_Engineering/releases)
 
-### 3. Assignment–Implementation Mapping Questions
+### 3. Assignment–Implementation Mapping
 
 **Formal Criteria & Documentation**
 
@@ -57,7 +57,7 @@ The reviewer has access to all relevant project resources:
   Design artifacts such as sequence and component diagrams were created to model behavior and interactions. These are documented in: [Software Design](https://github.com/tj0vtj0v/KI-B-4-Software_Engineering/wiki/Software-Design).  
 
 - **Implementation:**  
-  The software was developed iteratively with at least three working software versions demonstrated. Detailed iteration protocols are available at: [Implementation & Iterations](https://github.com/tj0vtj0v/KI-B-4-Software_Engineering/wiki/Implementation-&-Iterations).  
+  The software was developed iteratively with four working software versions demonstrated. Detailed iteration protocols are available at: [Implementation & Iterations](https://github.com/tj0vtj0v/KI-B-4-Software_Engineering/wiki/Implementation-&-Iterations).  
 
 - **Software Testing:**  
   Testing covers unit and integration levels, documented with traceability to requirements here: [Testing & Quality Assurance](https://github.com/tj0vtj0v/KI-B-4-Software_Engineering/wiki/Testing-&-Quality-Assurance).  
@@ -65,10 +65,10 @@ The reviewer has access to all relevant project resources:
 **Project Constraints**
 
 - **Simulated Interfaces:**  
-  Hardware interactions such as sensors were mathematically simulated. User interaction was modeled by a predefined start sequence due to lack of physical hardware.  
+  Hardware interactions such as sensors were mathematically simulated. User interaction is achieved via keyboard input.  
 
 - **Reuse of Existing Solutions:**  
-  Frequent libraries and modular design were reused following real-world manufacturer recommendations. External components are marked and explained in the documentation.  
+  Frequent libraries and modular design as well as Program implementation were reused following real-world manufacturer recommendations.
 
 ### 4. Implementation Steps
 
@@ -78,7 +78,7 @@ The development proceeded in five main steps across three iterations:
 2. First iteration focused on implementing the system control loop and the core backbone of the application.  
 3. Second iteration addressed all safety-critical components, ensuring security measures and system axioms that provide a stable foundation for subsequent development.  
 4. Third iteration completed the remaining essential components, overall program control, and the defrosting functionality.  
-5. Additional development beyond the core requirements was pursued due to interest and a comfortable development workflow, including modularization improvements, enhanced simulations, and better documentation to facilitate future reuse.  
+5. Fourth iteration implemented the last functionalities and final code documentation.  
 
 ### 5. Challenges
 
@@ -101,6 +101,8 @@ Seeing the complete system operate and simulate its behavior as intended brought
 Not all planned features are fully operational; only essential components are complete to ensure a working product. Some parts may be implemented before the final submission.
 
 Currently, during idle phases, the turntable continues spinning as a basic simulation. Interface comments and documentation have begun but remain incomplete, as I prioritized finishing core features first to avoid burnout. Given expected changes, detailed commenting was postponed to maintain momentum.
+
+Also with the most recent implemented User interaction not all possible combinations and paths could be tested, so there are still some bugs.
 
 Overall, while foundational work is solid, further improvements are planned.
 

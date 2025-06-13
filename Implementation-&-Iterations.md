@@ -33,4 +33,4 @@ Outcome: All program components were successfully implemented using Strategy and
 ### [Iteration 4: User Interaction and Interior Lighting](https://github.com/tj0vtj0v/KI-B-4-Software_Engineering/wiki/Iteration-4-%E2%80%90-User-Interaction)
 
 Goal: Extend the system with user interaction features and interior lighting control.  
-Outcome:
+Outcome: The microwave can now be operated via keyboard input, and interior lighting is successfully activated during operation.

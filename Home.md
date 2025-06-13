@@ -4,6 +4,8 @@ Welcome to the project wiki! This serves as the central hub for all documentatio
 
 Each major topic listed in the Table of Contents has its own dedicated page. The chapters below include a brief overview and a link to the corresponding detailed section.
 
+Here you can find the project's [Final Report](https://github.com/tj0vtj0v/KI-B-4-Software_Engineering/wiki/Final-Report)
+
 ---
 
 ## Table of Contents

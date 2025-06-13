@@ -153,8 +153,20 @@ It interfaces directly with motor control logic to apply program-specific rotati
 
 ---
 
-## Light 
+## Light
+
+The Light Controller manages the oven's internal light, turning it on or off based on program states or user actions. It maintains a reference to the Light hardware abstraction, which exposes a simple on state.
+
+This controller is designed for clear separation of concerns—allowing for testing and simulation while ensuring that user visibility inside the oven is synchronized with actual operation. The interface supports modular use, enabling integration with other components like door sensors or program states.
+
+![LightController](https://github.com/user-attachments/assets/47b198c5-d1a6-4075-85ff-91091b1c77b1)
 
 ---
 
 ## User Interaction
+
+The User Interaction Handler collects and processes input from the user during program execution. It monitors key events using the pynput.keyboard.Listener and exposes user actions in a structured form.
+
+This handler provides essential methods for interaction polling (get_interactions()), display updates, and state queries (get_latest_action()), enabling real-time command handling. It supports simulation as well as deployment scenarios and ensures decoupled, responsive UI behavior across input devices.
+
+![UserInteractionHandler](https://github.com/user-attachments/assets/7b3e4c0e-1184-4bea-b6cd-9be18ff8d0ca)

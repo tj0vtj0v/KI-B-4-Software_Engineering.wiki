@@ -150,3 +150,11 @@ Also implemented as a Singleton, it ensures stable, smooth rotation to promote u
 It interfaces directly with motor control logic to apply program-specific rotation profiles reliably.
 
 ![Turntable](https://github.com/user-attachments/assets/dda5a027-944f-433a-bcff-dad72e58f477)
+
+---
+
+## Light 
+
+---
+
+## User Interaction
